@@ -6,21 +6,8 @@
 * iterasi _list_  dengan `for`
 
 
-## Apa  itu  _list_?
-_list_ adalah variabel yang bisa menyimpan banyak data san banyak tipe data, atau dalam bahasa pemrograman lain disebut _array_
-
-Bagaimana caranya menyimpan banyak data dalam satu veriabel?
-
-Jawabannya menggunakan List.
-
-
-Apa saja poin-poin yang akan dipelajari?
-
-* Cara Membuat List dan Mengisinya
-* Cara Mangambil nilai dari List
-* Cara Menambahkan dan Menghapus isi List
-* Operasi pada List
-* List multi dimensi
+## Apa  itu  list ?
+_list_ adalah tipe salah  satu  tipe data yang bisa menyimpan banyak data dan banyak tipe data, atau dalam bahasa pemrograman lain disebut _array_
 
 ## Cara Membuat List di Python
 List dapat kita buat seperti membuat variabel biasa, namun nilai variabelnya diisi dengan tanda kurung siku ([]).
