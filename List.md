@@ -60,7 +60,7 @@ buah = ["apel", "anggur", "mangga", "jeruk"]
 
 # Misanya kita ingin mengambil mangga
 # Maka indeknya adalah 2
-print buah[2] #"mangga"
+print (buah[2]) #"mangga"
 
 ```
 
@@ -78,12 +78,12 @@ Untuk memantapkan pemahaman, silahkan coba latihan berikut.
 my_friends = ["Anggun", "Dian", "Agung", "Adi", "Adam"]
 
 # Tampilkan isi list my_friends dengan nomer indeks 3
-print "Isi my_friends indeks ke-3 adalah: {}".format(my_friends[3])
+print ("Isi my_friends indeks ke-3 adalah: {}".format(my_friends[3]))
 
 # Tampilkan semua daftar teman
-print "Semua teman: ada {} orang".format(len(my_friends))
+print ("Semua teman: ada {} orang".format(len(my_friends)))
 for friend in my_friends:
-    print friend
+    print (friend)
 ```
 
 Pada kode di atas, kita menggunakan fungsi len() untuk mengambil panjang list.
@@ -133,10 +133,10 @@ Hasilnya "manggis" akan ditambahkan setelah item terakhir.
 `["jeruk", "apel", "mangga", "duren", "manggis"]`
 Metode yang kedua menggunakan prepend().
 
-Metode prepend() akan menambahkan item dari depan atau awal list.
+Metode `prepend()` akan menambahkan item dari depan atau awal _list_ .
 
 Contoh:
-```{}]
+```{.py}
 #list mula-mula
 buah = ["jeruk", "apel", "mangga", "duren"]
 buah.prepend("anggur")
@@ -149,6 +149,7 @@ Selain prepend() dan append() kita juga bisa mengginakan method insert() untuk m
 
 ![Alt Menambahkan item dengan method insert](https://www.petanikode.com/img/python/list/insert.svg)
 Contoh:
+
 ```{.py}
 #list mula-mula
 buah = ["jeruk", "apel", "mangga", "duren"]
@@ -182,7 +183,7 @@ while(not stop):
 print "=" * 10 
 print "Kamu memiliki {} hobi".format(len(hobi))
 for hb in hobi:
-    print "- {}".format(hb)
+    print ("- {}".format(hb))
 ```
 Coba eksekusi dan inputkan sebuah nilai.
 
@@ -225,7 +226,7 @@ todo_list = [
 # yang berada di indeks ke-3
 del todo_list[3]
 
-print todo_list
+print (todo_list)
 Hasilnya, "Belajar Sulap" akan dihapus:
 
 ['Balajar Python', 'Belajar Django', 'Belajar MongoDB', 'Belajar Flask']
@@ -241,7 +242,7 @@ a = ["a", "b", "c", "d"]
 # kemudian kita hapus b
 a.remove("b")
 
-print a
+print (a)
 
 ```
 Hasilnya:
@@ -259,7 +260,7 @@ Contoh:
 warna = ["merah", "hijau", "kuning", "biru", "pink", "ungu"]
 
 # Kita potong dari indeks ke-1 sampai ke-5
-print warna[1:5]
+print (warna[1:5])
 ```
 Hasilnya:
 
@@ -288,7 +289,7 @@ playlist_favorit = [
 # Mari kita gabungkan keduanya
 semua_lagu = list_lagu + playlist_favorit
 
-print semua_lagu
+print (semua_lagu)
 ```
 Hasilnya:
 
@@ -310,7 +311,7 @@ ulangi = 5
 
 now_playing = playlist_favorit * ulangi
 
-print now_playing
+print (now_playing)
 ```
 
 Hasilnya:
@@ -318,8 +319,6 @@ Hasilnya:
 `['Break Out', 'Now Loading!!!', 'Break Out', 'Now Loading!!!', 'Break Out', 'Now Loading!!!', 'Break Out', 'Now Loading!!!', 'Break Out', 'Now Loading!!!']`
 
 ## List Multi Dimensi
-Pada contoh-contoh di atas, kita hanya membuat list satu dimensi saja.
-
 List dapat juga memiliki lebih dari satu dimensi atau disebut dengan multi dimensi.
 
 List multi dimensi biasanya digunakan untuk menyimpan struktur data yang kompleks seperti tabel, matriks, graph, tree, dsb.
@@ -338,20 +337,11 @@ list_minuman = [
 
 # Cara mengakses list multidimensi
 # misalkan kita ingin mengambil "es kopi"
-print list_minuman[2][0]
+print list_minuman[2][0]  #"Es Kopi"
 ```
-Anka dua 2 pada kode di atas, menujukan indeks list yang akan kita akses. Kemudian setelah dapat list-nya baru kita ambil isinya.
+Angka dua 2 pada kode di atas, menujukan indeks list yang akan kita akses. Kemudian setelah dapat list-nya baru kita ambil isinya.
 
-Hasil outputnya:
-
-`"Es Kopi"`
-
-Bagaimana kalau kita ingin menampilkan semua isi dalam list multi dimensi?
-
-Gampang…
-
-Tinggal gunakan perulangan bersarang.
-
+untuk menampilkan  semua elemen list gunakan perulangan bersarang ( _nested loop_)
 ```
 # List minuman dengan 2 dimensi
 list_minuman = [
@@ -362,7 +352,7 @@ list_minuman = [
 
 for menu in list_minuman:
     for minuman in menu:
-        print minuman
+        print (minuman)
 ```
 
 Hasilnya:
