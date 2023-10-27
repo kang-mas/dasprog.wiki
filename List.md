@@ -378,3 +378,25 @@ Es Kopi
 Es Campur
 Es Teler
 ```
+
+---
+## QUIZ
+---
+sempurnakan potongan program  dibawah ini.
+ `x` tipe data _list_ denga item `[4,6,7,3,9]` sebagai  input ddan outputnya  adalah `x=[4,6,14,6,18]`  ( mmenggandakan item yang bernilai ganjil)    
+```{.py}
+
+#namafile: multiple_odd.py
+
+x=[4,6,7,3,9]
+# output x=[4,6,14,6,18]
+print(x)
+
+for i, v in enumerate(x):
+    if v % 2 !=  0 :
+        #lengkapi
+
+#tampilkan hasilnya
+print(x)
+
+```
