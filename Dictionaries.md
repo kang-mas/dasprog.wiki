@@ -7,25 +7,12 @@
 
 ## Apa itu  _Dictionaries_ ?
 
-Pada pembahasan seblumnya, kita sudah mengenal stuktur data list yang mampu menyimpan berbagaimacam hal. List biasanya digunakan untuk menyimpan koleksi data.
-
-Namun, list ternyata memiliki kekurangan.
-
-Kekurangannya: ia tidak bisa menggunakan kata kunci untuk mengakses itemnya. Hanya bisa menggunakan nomer indeks saja.
-
-Tapi tenang saja…
-
-Kekurangn ini sudah ditutipi oleh Dictionary.
-
-
-
-### Apa itu Dictionary pada Python?
-Dictionary adalah stuktur data yang bentuknya seperti kamus. Ada kata kunci kemudian ada nilaninya. Kata kunci harus unik, sedangkan nilai boleh diisi denga apa saja.
+Dictionary adalah stuktur data yang bentuknya pasngan _key_ dan _value_ dan dalam bahasa _php_ biasanya dikenal dengan _associative array_,kata kunci kemudian ada nilaninya. Kata kunci harus unik, sedangkan nilai bisa berupa semua tipe data.
 
 Contoh:
 ```{.py}
-maahasiswa = {
-    "nama": "Abyasa",
+mahasiswa = {
+    "nama": "mahesa",
     "NIM" : "12345678"
 }
 ```
@@ -38,12 +25,11 @@ Dalam bahasa pemrograman lain (seperti PHP), Dictionary juga dikenal dengan sebu
 ## Membuat Dictionary
 Hal yang wajib ada di dalam pembuatan Dictionary adalah:
 
-* nama dictionary,
-* key,
-* value,
-
-buka dan tutupnya menggunakan kurung kurawal.
-Antara key dan value dipisah dengan titik dua (:) dan apabila terdapat lebih dari satu item, maka dipisah dengan tanda koma (,).
+* nama dictionary, key, value,
+* _nama dictionary_ berlaku aturan yang sama dengan nama variabel
+* _key dictionary_ harus unik
+* diapit menggunakan kurung kurawal/curl bracket ({}).
+* _key_ dan _value_ dipisah dengan titik dua (:) dan apabila terdapat lebih dari satu item, maka dipisah dengan tanda koma (,).
 
 Contoh satu item:
 ```{.py}
