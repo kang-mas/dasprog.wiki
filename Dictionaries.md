@@ -19,7 +19,7 @@ Kekurangn ini sudah ditutipi oleh Dictionary.
 
 
 
-###Apa itu Dictionary pada Python?
+### Apa itu Dictionary pada Python?
 Dictionary adalah stuktur data yang bentuknya seperti kamus. Ada kata kunci kemudian ada nilaninya. Kata kunci harus unik, sedangkan nilai boleh diisi denga apa saja.
 
 Contoh:
