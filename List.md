@@ -270,7 +270,7 @@ Hasilnya:
 Ada beberapa operasi yang bisa dilakukan terhadap List, diantaranya:
 
 * Penggabungan (+)
-* Perkalian (*)
+* Perkalian (`*`)
 Contoh:
 
 ```
@@ -385,7 +385,15 @@ print(x)
 for i, v in enumerate(x):
     if v % 2 !=  0 :
         #lengkapi
+        # solusi 1
+        #temp=v*2 # atau temp *=2
+        #x[i] = temp
 
+        #ssolusi 2
+        x[i] = v * 2 
+
+        #ssolusi 3
+        #x[i] *= 2 #x[i]=x[i]*2
 #tampilkan hasilnya
 print(x)
 
