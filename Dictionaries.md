@@ -289,8 +289,9 @@ elif (satuan == "k"):
 #filename:quizlistmahasiswa.py
 import os
 
+listmahasiswa={}
 while True:    
-    os.system("cls")
+    #os.system("cls")
     
     print("==Program Data Mahasiswa==")
     print("==========================")
