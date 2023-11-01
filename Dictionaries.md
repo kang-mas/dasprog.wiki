@@ -285,4 +285,30 @@ elif (satuan == "k"):
 ---
 ##QUIZ
 ---
+```{.py}
+#filename:quizlistmahasiswa.py
+import os
 
+while True:    
+    os.system("cls")
+    
+    print("==Program Data Mahasiswa==")
+    print("==========================")
+    print("1. Input Data Mahasiswa")
+    print("2. Cari Data Mahasiswa")
+    print("3. Ubah Data Mahasiswa")
+    print("4. Keluar")
+    print("==========================")
+
+    pilihan = input("masukkan pilihan :")
+    if pilihan == "1":
+        # tambah data dictionary
+    elif pilihan=="2":
+        # cari data berdasrkan nim
+    elif pilihan == "3":
+        # ubah data berdasarkan nim
+    elif pilihan=="4":
+        break
+    else 
+        print("pilihan tidak tersedia")
+```
