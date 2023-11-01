@@ -209,7 +209,7 @@ Contoh:
 ```{.py}
 # membuat dictionary user
 user = {
-    "name": "petanikode"
+    "name": "mahesa"
 }
 
 # menambahkan password
@@ -224,7 +224,7 @@ print(user)
 ```
 Hasilnya:
 ```
-{'name': 'petanikode', 'password': 'akucintakamu123'}
+{'name': 'mahesa', 'password': 'akucintakamu123'}
 {'name': 'peternaklinux', 'password': 'akucintakamu123'}
 ```
 ## Mengambil Panjang Dictionary
@@ -242,3 +242,47 @@ books = {
 # mencetak jumlah data yang ada di dalam dictionary
 print("total buku: %d" % len(books)) #total buku : 3
 ```
+
+## Review Quiz Konversi Suhu
+
+```{.py}
+
+indeks = {
+    "Celcius ": "c",
+    "Reamur ": "r",
+    "Fahrenheit ": "f",
+    "Kelvin ": "k"
+}
+print("indeks Skala Satuan Suhu")
+for i in indeks:
+    print("Satuan Suhu :", i, "/t indeks : ", indeks[i])
+
+suhu = float(input("Masukkan Suhu : "))   
+satuan = input("Masukkan Indeks Skala Satuan Suhu : ") 
+
+if (satuan == "c"):
+    print(suhu, "derajat celcius : ")
+    print("Reamur = ", (suhu*4/5),"derajat")
+    print("Fahrenheit = ", (suhu*9/5)+32,"derajat")
+    print("Kelvin = ", suhu + 273,"derajat")
+elif (satuan == "r"):
+    print(suhu, "derajat reamur : ")
+    print("Celcius = ", (suhu*5/4),"derajat")
+    print("Fahrenheit = ", (suhu*9/4)+32,"derajat")
+    print("Kelvin = ", (suhu*5/4) + 273,"derajat")
+elif (satuan == "f"):
+    print(suhu, "derajat fahrenheit : ")
+    print("Celcius = ", (5/9)*(suhu-32),"derajat")
+    print("Reamur = ", (4/9 * (suhu-32)),"derajat")
+    print("Kelvin = ", (5/9)*(suhu-32)+273,"derajat")
+elif (satuan == "k"):
+    print(suhu, "derajat kelvin : ")
+    print("Celcius = ", suhu-273,"derajat")
+    print("Reamur = ", (4/5) * (suhu-273),"derajat")
+    print("Fahrenheit = ", ((9/5)*(suhu-273) + 32),"derajat")
+```
+
+---
+##QUIZ
+---
+

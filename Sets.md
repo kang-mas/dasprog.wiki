@@ -276,7 +276,7 @@ print(z)
 ## Daftar metode Built_in tipe data Set 
 
 
-|Method	|Description
+|**Method**	|**Description**
 |:-------------------------------|:------------------------------------------------------------------------------|
 | `add()`	                     | Adds an element to the set                                             |
 | `clear()`						 | Removes all the elements from the set                                  |
