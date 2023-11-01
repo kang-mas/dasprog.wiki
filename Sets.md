@@ -297,7 +297,7 @@ print(z)
 |`update()`	                     | Update the set with the union of this set and others|
 
 ## Perbedaan list, tuple dan set
-'''
+```
 # use of list, tuple, set and 
 # dictionary
  
@@ -368,4 +368,4 @@ del d[10]
 
 print("Dictionary", d)
 
-'''
+```
