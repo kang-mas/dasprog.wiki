@@ -42,7 +42,7 @@ siji = "isinya satu" # <-- ini juga string
 Sama seperti list, _Tuple_ juga memiliki indeks untuk Mengakses item di dalamnya. Indeks _Tuple_ dan list selalu dimulai dari nol 0.
 
 Contoh:
-```{.py}`
+```{.py}
 # membuat _Tuple_
 nama = ('unwaha', 'jaya', '2023')
 
