@@ -18,9 +18,9 @@ while True:
     if pilihan == "1":
         # tambah data dictionary
         # passs
-        nim =input("Masukkan NIM            :")
-        nama=input("Masukkan Nama Mahasiswa :")
-        umur=input("Masukkan Umur Mahasiswa :")
+        nim =input("Masukkan NIM [Harus diisi]:")
+        nama=input("Masukkan Nama Mahasiswa   :")
+        umur=input("Masukkan Umur Mahasiswa   :")
         mahasiswa={}
         mahasiswa.update({"nama":nama})
         mahasiswa.update({"nim":nim})
@@ -33,7 +33,7 @@ while True:
     elif pilihan=="2":
         # cari data berdasrkan nim
         #pass
-        nim=input("Masukkan NIM yang dicari :")
+        nim=input("Masukkan NIM yang dicari [tidak boleh kosong] :")
         if nim in listmahasiswa:
             mahasiswa=listmahasiswa[nim]
             print(mahasiswa)
