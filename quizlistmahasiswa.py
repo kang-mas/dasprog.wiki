@@ -17,7 +17,7 @@ while True:
     pilihan = input("masukkan pilihan :")
     if pilihan == "1":
         # tambah data dictionary
-        # pass
+        # passs
         nim =input("Masukkan NIM            :")
         nama=input("Masukkan Nama Mahasiswa :")
         umur=input("Masukkan Umur Mahasiswa :")
