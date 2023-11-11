@@ -1,4 +1,4 @@
-# Pengenalan dan Konsep OOP 🐍
+# Pengenalan dan Konsep OOP 
 
 Dalam proses penulisan program, kita biasanya akan terlibat sebuah “diskusi” tentang kapan struktur sebuah kode dikatakan bagus. Apakah yang menganut konsep Object Oriented Programming (OOP), atau yang mengikuti konsep prosedural, atau bahkan konsep fungsional?
 
