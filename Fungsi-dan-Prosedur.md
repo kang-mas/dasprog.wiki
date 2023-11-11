@@ -421,4 +421,317 @@ if __name__ == "__main__":
     while(True):
         show_menu()
 ```
-Cobalah untuk mengeksekusinya dan perhatikan hasilnya.v
+Cobalah untuk mengeksekusinya dan perhatikan hasilnya.
+
+## Fungsi lambda
+
+Pada tutorial sebelumnya, kita pernah belajar membuat fungsi di Python dengan def. Kali ini kita akan membahas cara membuat fungsi dengan lambda expression.
+
+Membuat fungsi dengan lambda expression, berbeda dengan def. Bahkan, lambda expression memiliki kelebihan yang tidak dimiliki def.
+
+Nah di tutorial ini, kita akan membahas konsep dasar lambda di python dilengkapi dengan contohnya.
+
+Harapannya, nanti kamu akan bisa paham cara membuat fungsi dengan lambda expression serta dapat menggunakannya dalam program.
+
+Baiklah, mari kita mulai…
+
+
+Apa itu Lambda Expression?
+Lambda expression di Python adalah sebuah ekspresi untuk membuat fungsi.
+
+Lambda sendiri berasal dari teori kalkulus, yakni Lambda Calculus yang dikenalkan oleh Alonzo Church di tahun 1930.
+
+Berkat lambda, kita bisa membuat fungsi tanpa nama atau dikenal juga dengan anonymous function.
+
+Misalkan kita punya fungsi penjumlahan kuadrat seperti ini:
+
+def suqare_sum(x,y):
+  return x**2 + y**2
+Nah, dengan lambda.. kita tidak perlu menggunakan def dan return, bahkan kita juga tidak perlu menuliskan namanya.
+
+lambda x,y : x**2 + y**2
+Lah! terus nanti bagiaman cara memanggilnya?
+
+Kan gak punya nama 🤔?
+
+Mari kita bahas dulu…
+
+Cara Menggunakan Lambda Expression
+Nah sudah tahu kan apa itu Lambda?
+
+Intinya, lambda digunakan untuk membuat fungsi dalam satu baris ekspresi.
+
+Ini adalah format untuk membuat fungsi lambda:
+
+Fungsi lambda di Python
+Lambda bisa memiliki lebih dari satu argumen atau parameter, tapi hanya bisa memiliki satu ekspresi atau isi.
+
+Contoh:
+
+greeting = lambda name: print(f"Hello, {name}") 
+Karena fungsi lambda tidak punya nama, jadi kita butuh variabel untuk menyimpannya.
+
+Nanti saat kita mau panggil, kita tinggal tuliskan saja nama variabelnya seperti ini:
+
+greeting("Petani Kode")
+greeting("Dian")
+greeting("Ayu")
+Mari kita coba…
+
+Contoh Fungsi lambda di Python
+Wah! bukannya ini sama saja seperti kita membuat fungsi dengan def 🤔?
+
+Iya memang sama..
+
+Tapi bedanya, lambda khusus untuk fungsi yang berisi satu ekspresi dan sifat fungsinya akan anonymous.
+
+
+Anonymous Function di Python
+Karena lambda adalah anonymous function, ia akan bebas menggunakan nama apa saja.
+
+Dengan kata lain, fungsi lambda bisa disimpan di variabel mana pun.
+
+Ini tentunya tidak bisa dilakukan oleh fungsi yang dibuat dengan def.
+
+Coba perhatikan ini:
+
+fungsi anonymous di Python
+Saya mencoba membuat fungsi say_hello() dengan def, kemudian menyimpannya ke dalam variabel ucapin.
+
+Tapi malah error!
+
+Ini karena fungsi tersebut bukanlah fungsi anonymous yang boleh dibah-ubah namanya.
+
+Lalu coba perhatikan di baris terakhir, fungsi lambda greeting() yang sudah dibuat disimpan lagi ke variabel yang berbeda, yakni sapa.
+
+greeting = lambda name: print(f"Hello, {name}")
+sapa = greeting
+greeting("Andi")
+sapa("Neli")
+Hasilnya nggak akan error, karena ini adalah fungsi anonymous atau lambda.
+
+
+Eksekusi Lambda Secara Langsung
+Kelebihan fungsi lambda dibandingkan def adalah bisa kita eksekusi langsung.
+
+Maksudnya?
+
+Ya bisa kita pakai langsung, tanpa harus memanggil namanya.
+
+Contohnya:
+
+(lambda x,y: x**2 + y**2)(4,6)
+Tanda kurung yang mengapit fungsi lambda artinya kita akan langsung mengeksekusi fungsi tersebut.
+
+Lalu kurung berikutnya akan berisi parameter.
+
+Angka 4 dan 6 adalah parameter x dan y yang akan diberikan kepada fungsi lambda.
+
+Mak akita akan langsung mendapatkan hasilnya, yakni: 4**2 + 6**2 = 52.
+
+Hasil dari eksekusi ini bisa juga kita simpan ke dalam variabel.
+
+hasil = (lambda x,y: x**2 + y**2)(4,6)
+Mengapa Harus Pakai Lambda?
+Kita memang tidak harus selalu menggunakan Lambda, tapi dalam kasus tertentu lambda lebih baik dibandingkan fungsi biasa.
+
+Lambda biasanya dibutuhkan saat kita ingin membuat fungsi dalam satu baris.
+
+Biasanya saat menggunakan fungsi-fungsi seperti filter(), map(), dan reduce() kita akan membutuhkan lambda.
+
+Mengapa?
+
+Karena di fungsi-fungsi tersebut membutuhkan parameter fungsi.
+
+Contoh:
+
+bilangan = [10,2,8,7,5,4,3,11,0, 1]
+filtered_result = map (lambda x: x*x, bilangan) 
+print(list(filtered_result))
+Hasilnya:
+
+[100, 4, 64, 49, 25, 16, 9, 121, 0, 1]
+Pada fungsi map() kita memberikan parameter dengan fungsi lambda.
+
+Mengapa bisa begitu?
+
+Karena lambda bisa disimpan ke dalam variabel, otmatis dia akan bisa juga jadi parameter.
+
+Satu lagi contoh dengan fungsi filter():
+
+>>> # menentukan bilangan genap
+>>> genap = lambda x: x%2 == 0
+>>> list(filter(genap, range(11)))
+[0, 2, 4, 6, 8, 10]
+Atau bisa dibuat dalam satu baris seperti ini:
+
+>>> list(filter(lambda x: x%2 == 0, range(11)))
+[0, 2, 4, 6, 8, 10]
+Jadi mengepa harus pakai Lambda?
+
+Ya karena kita akan membutuhkannya saat menggunakan fungsi tertentu
+
+## Apa Maksud dari *args dan **kwargs pada Python?
+
+Python
+Python Args dan Kwargs
+*args dan **kwargs sebenarnya adalah sebuah variabel. Kadang juga disebut dengan magic variable, karena kemampuannya yang aneh. 😄
+
+Variabel ini memiliki kemampuan khusus karena ada tanda bintang (*) di depannya.
+
+Kalau tidak ada itu…
+
+…maka akan menjadi variabel yang biasa-biasa saja.
+
+Lalu bagaimana cara menggunakan dalam program?
+
+Kapan waktu yang tepat menggunakannya?
+
+Apa bedanya *args dan **kwargs?
+
+Mari kita bahas.
+
+
+Kapan *args dan **kwargs digunakan?
+Jika kita mencoba membuat variabel dengan nama *args dan **kwargs, maka akan terjadi error.
+
+Error saat membuat variabel args
+Kenapa bisa begitu?
+
+Karena ada simbol bintang (*) di depannya. Sedangkan pada aturan penulisan variabel di Python, kita tidak dibolehkan menggunakan simbol di depan, kecuali underscore (_).
+
+Lalu di mana penggunaannya?
+
+Variabel *args dan **kwargs digunakan sebagai parameter pada fungsi.
+
+Contoh:
+
+# Pembuatan fungsi
+def panggil(*nama):
+    print "daftar orang yang dipanggil:"
+    for orang in nama:
+        print orang
+
+# pemanggilan fungsi
+panggil("dian", "deni", "agus")
+Catatan: nama *args dan **kwargs bukanlah sesuatu yang baku. Kita juga bisa membuatnya sesuka hati seperti *nama, **nama, *buku, dsb.
+Hasil outputnya:
+
+daftar orang yang dipanggil:
+dian
+deni
+agus
+Pada contoh di atas, kita memberikan tiga paramter ke dalam fungsi panggil().
+
+panggil("dian", "deni", "agus")
+Sedangkan pada pembuatanya kita hanya menggunakan satu parameter, yaitu: *nama.
+
+Kok bisa?
+
+Inilah ajaibnya.
+
+Saat kita menambahkan tanda bintang (*) di depan parameter, kita bisa memberikan parameter berapapun yang kita inginkan saat pemanggilan.
+
+panggil("dian", "deni", "agus")
+panggil("toni", "amir", "dian", "deni", "agus")
+panggil("dion", "beni", "heri", "hadi")
+Jadi, kapan waktu yang tepat menggunakan *args dan **kwargs?
+
+Waktu yang tepat menggunakan *args dan **kwargs adalah saat kita membuat fungsi dan jumlah parameternya tidak jelas alias tidak pasti (not fixed).
+
+Biasanya kan kita membuat seperti ini:
+
+def colek(nama1, nama2, nama2):
+    pass
+Fungsi tersebut hanya mampu menerima tiga parameter saja.
+
+colek("eko", "rian", "dwi")
+
+# coba berikan 1 parameter pasti akan error
+colek("anto")
+Lalu bagaimana kalau ingin lebih dari tiga, kadang juga kita ingin satu saja?
+
+di sanalah kita harus menggunakan *args dan **kwargs.
+
+
+Apa Perbedaan dari *args dan **kwargs?
+Perbedaan yang paling terlihat adalah dari jumlah tanda bintangnya.
+
+*args menggunakan satu tanda bintang, sedangkan **kwargs menggunakan dua tanda bintang.
+
+Antara tanda bintang satu dan dua, itu memiliki perbedaan:
+
+* artinya akan membuat parameter menjadi tuple.
+** artinya akan membuat parameter menjadi dictionary.
+Belum tahu tentang apa itu tuple dan dictionary?
+
+Silahkan baca:
+
+Mengenal Struktur data Tuple di Python (coming soon)
+Mengenal Struktur data Dictionary di Python (coming soon)
+Antara *args dan **kwargs, cocoknya dipakai di mana?
+
+Sebenarnya tergantung dari kasusnya.
+
+Saat kita menggunakan **kwargs kita diharuskan membuat keyword atau kata kunci ke dalam parameternya.
+
+Seperti ini:
+
+panggil(nama="petanikode")
+Untuk lebih jelasnya, silahkan perhatikan contoh program berikut:
+
+# membuat fungsi dengan parameter *args
+def kirim_sms(*nomer):
+    print nomer
+
+# membuat fungsi dengan parameter **kwargs
+def tulis_sms(**isi):
+    print isi
+
+# Pemanggilan fungsi *args
+kirim_sms(123, 888, 4444)
+
+# pemanggilan fungsi **kwargs
+tulis_sms(tujuan=123, pesan="apa kabar")
+Hasil outputnya:
+
+(123, 888, 4444)
+{'tujuan': 123, 'pesan': 'apa kabar'}
+Kita juga bisa memanggil fungsinya seperti ini:
+
+# siapkan parameternya
+list_nomer = [123, 888, 4444]
+isi_sms = {'tujuan': 4444, 'pesan': 'mau daftar pak'}
+
+# pemanggilan fungsi
+kirim_sms(*list_nomer)
+tulis_sms(**isi_sms)
+Hasil ouutputnya juga akan sama.
+
+Contoh Kasus di Dunia Nyata
+Bagaimana contoh penggunaan *args dan **kwargs di dunia nyata?
+
+Seperti yang telah kita ketahui, dengan *args dan **kwargs kita bisa membuat parameter fungsi menjadi dinamis.
+
+Salah satu contoh kasus penerapannya di dunia nyata: Fungsi untuk menghitung nilai rata-rata.
+
+Karena data yang akan kita hitung nilai rata-ratanya bersifat dinamis, maka kita harus menggunakan *args atau **kwargs.
+
+Contoh programnya:
+
+# membuat fungsi rata-rata
+def rata_rata(*data):
+    banyak_data = len(data)
+    jumlah_data = sum(data)
+    nilai_rata_rata = float(jumlah_data) / float(banyak_data)
+    return nilai_rata_rata
+
+print rata_rata(2,4,1,2,4,1,2,3,4,5,1,8,2)
+Fungsi len() adalah fungsi untuk menghitung banyak data yang terdapat dalam tuple atau list. Sedangkan fungsi sum() adalah fungsi untuk menjumlahkan semua data-nya.
+
+Selanjutnya kita terapkan rumus nilai rata-rata:
+
+rata_rata = jumlah_data / banyak_data
+Hasil outputnya:
+
+3.0
