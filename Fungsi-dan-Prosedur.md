@@ -1,36 +1,25 @@
 
-Pada pembuatan program yang kompleks dan memiliki banyak fitur, disarankan menggunakan fungsi.
+Pada pembuatan program yang kompleks dan memiliki banyak fitur, disarankan menggunakan __Fungsi__.
 
-karena Bisa jadi kita akan kerepotan menulis kode programnya, karena banyak yang harus ditulis dan kode akan menjadi sulit dibaca dan dirawat (maintenance).
+karena Bisa jadi kita akan kerepotan menulis kode programnya, karena banyak yang harus ditulis dan kode akan menjadi sulit dibaca dan dirawat (_maintenance_).
 
-Dengan fungsi, kita dapat memecah program besar menjadi sub program yang lebih sederhana.
+Dengan __fungsi__, kita dapat memecah program besar menjadi sub program yang lebih sederhana.
 
-Masing-masing fitur pada program dapat kita buat dalam satu fungsi.
+Masing-masing fitur pada program dapat kita buat dalam satu __fungsi__.
 
 Pada saat kita membutuhkan fitur tersebut, kita tinggal panggil fungsinya saja.
 
-Hal ini akan kita coba pada contoh program yang sudah saya sediakan di bawah.
-
-Namun, terlebih dahulu…
-
-Kita harus memahami teori dasar dan hal apa saja yang harus kita ketahui tentang fungsi di Python.
-
-
-
 ## Cara Membuat Fungsi pada Python
-Fungsi pada Python, dibuat dengan kata kunci def kemudian diikuti dengan nama fungsinya.
+__Fungsi__ pada Python, dibuat dengan kata kunci `def` kemudian diikuti dengan nama fungsinya.
 
 Contoh:
 ```{.py}
 def nama_fungsi():
     print "Hello ini Fungsi"
 ```
-Sama seperti blok kode yang lain, kita juga harus memberikan identasi (tab atau spasi 2x) untuk menuliskan isi fungsi.
 
-Membuat Fungsi di Python
-Setelah kita buat fungsinya, lalu apa?
-
-Setelah kita buat, kita bisa memanggilnya seperti ini:
+### Membuat Fungsi di Python
+Setelah __fungsi__ dibuat, kita bisa memanggilnya seperti ini:
 
 `nama_fungsi()`
 
@@ -66,22 +55,11 @@ Hello, Selamat Pagi
 Hello, Selamat Pagi
 '''
 ```
-Mudah bukan?
 
-Intinya apapun yang ada di dalam fungsi, ketika dipanggil itulah yang akan dilakukan.
+__fungsi__ juga dapat dipanggil pada __fungsi__ lain, bahkan bisa memanggil dirinya sendiri. __Fungsi__ yang memanggil dirinya sendiri, disebut fungsi rekursif.
 
-FYI: fungsi juga dapat dipanggil pada fungsi lain, bahkan bisa memanggil dirinya sendiri. Fungsi yang memanggil dirinya sendiri, disebut fungsi rekursif.
-Fungsi dengan Parameter
-Sekarang, bagaimana kalau kita ingin memberikan input nilai ke dalam fungsi?
-
-Gampang…
-
-Kita bisa manfaatkan parameter.
-
-## Apa itu parameter?
-
+### Fungsi dengan Parameter
 Parameter adalah variabel yang menampung nilai untuk diproses di dalam fungsi.
-
 Fungsi dengan parameter
 Contoh:
 ```{.py}
@@ -91,9 +69,7 @@ def salam(ucapan):
 ```
 Pada contoh diatas, kita membuat fungsi dengan parameter ucapan.
 
-Lalu bagaimana cara memanggilnya?
-
-Cara pemanggilan fungsi yang memiliki parameter adalah seperti ini:
+Cara memanggil fungsi yang memiliki parameter adalah seperti ini:
 
 `salam("Selamat siang")`
 
