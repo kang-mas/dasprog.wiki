@@ -676,6 +676,7 @@ Hasil outputnya:
 ## QUIZ
 ```{.py}
 #filename:quizlistmahasiswa.py
+#filename:quizlistmahasiswa.py
 import os
 import json
 
@@ -713,7 +714,7 @@ def tambahMahasiswa():
 #end fungsi
 #TUGAS
 #fungsi editMahasiswa 
-def editmahasiswa(nim):
+def editMahasiswa(nim):
 
 #end
 
@@ -745,12 +746,7 @@ while True:
         # cari data berdasrkan nim
         #pass
         nim=input("Masukkan NIM yang dicari [tidak boleh kosong] :")
-        if nim in listmahasiswa:
-            mahasiswa=listmahasiswa[nim]
-            print(mahasiswa)
-        else:
-            print("NIM tidak ditemukan!")
-
+        cariMahasiswa(nim)
         while True:
             x_quit=input("Tekan enter untuk  kembali ke menu")
             if x_quit =="":
@@ -761,26 +757,17 @@ while True:
         # ubah data berdasarkan nim
         #pass
         nim=input("Masukkan NIM data mahasiswa yang akan diubah :")
-        
-        if nim in listmahasiswa:
-            mahasiswa=listmahasiswa[nim]
-            print(mahasiswa)
-            nama=input("Masukkan Nama Mahasiswa   :")
-            umur=input("Masukkan Umur Mahasiswa   :")
-            if nama != "" :
-                mahasiswa.update({"nama": nama})
-            if umur != "" :
-                mahasiswa.upate({"umur":int(umur)})
-
-            listmahasiswa.update({nim:mahasiswa})
-        else:
-            print("NIM tidak ditemukan!")
+        editMahasiswa(nim) 
+       
         while True:
             x_quit=input("")
             if x_quit =="":
                 break
+    elif pilihan =="4":
+        nim=input("Masukkan NIM Data Mahasiswa yang akan dihapus")
+        hapusMahasiswa(nim)
 
-    elif pilihan=="4":
+    elif pilihan=="5":
         break
     else :
         print("pilihan tidak tersedia")
